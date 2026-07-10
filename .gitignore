@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+MacToys.app/
+MacToys.dmg
+.DS_Store
